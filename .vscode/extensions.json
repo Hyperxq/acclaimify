@@ -63,7 +63,7 @@
     "nrwl.angular-console",
     "op-chen.react-hooks-snippet",
     "orta.vscode-jest",
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     "pkief.material-icon-theme",
     "quicktype.quicktype",
     "redhat.vscode-yaml",
@@ -90,6 +90,5 @@
     "yzhang.markdown-all-in-one",
     "zhang-renyang.vscode-react",
     "zhuangtongfa.material-theme"
-
   ]
 }
